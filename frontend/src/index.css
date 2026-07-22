@@ -1,0 +1,17 @@
+body {
+  background-color: #f5f7fb;
+}
+
+.card {
+  border-radius: 0.75rem;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+}
+
+@media print {
+  .no-print, nav, footer {
+    display: none !important;
+  }
+}
